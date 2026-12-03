@@ -662,6 +662,7 @@ html:not(.a11y-rm) body #emteste.emt-0 .emt-tmp{animation:emtfim 1.2s ease-in-ou
 html body #emteste.emt-pz #emt-r{opacity:.55}
 html body.emt-on{overflow:hidden}
 @media print{html body #emteste{display:none!important}}
+#emteste .emt-b.emt-end{background:#b42318;border-color:#b42318;color:#fff}#emteste .emt-b.emt-end:hover{filter:brightness(1.1)}
 /* ===== v1.026 · modo leve (computadores mais antigos) ===== */
 html.leve *,html.leve *::before,html.leve *::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}
 html.leve body .card,html.leve body .tcard,html.leve body #drawer,html.leve body .kpi,html.leve body .btn{box-shadow:none!important}
@@ -1703,3 +1704,89 @@ html body .cgbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-
 html body .cgt td,html body .cgt th{text-align:center}html body .cgt .cgin{width:64px;text-align:center}html body .cgt .cgin.ok{outline:2px solid #16a34a}
 html body tr.domgr>td{padding:10px 12px 4px!important;background:color-mix(in srgb,var(--acc,#1f6f8b) 7%,transparent)}html body .domgrn{font-weight:800;font-size:15px}html body .domgrw{margin-left:10px;font-weight:800;color:var(--acc,#1f6f8b)}html body .domgrs{margin-left:10px;font-size:12px}
 html body tr.relsub>td:first-child{padding-left:22px!important}html body tr.relgr>td{background:#f2f6f8}
+/* DT › Sínteses Descritivas */
+html body .sdtl{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+html body .sdtal{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--panel)}
+html body .sdth{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+html body .sdtn{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px;margin-bottom:8px}
+html body .sdtn label{display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--mut)}
+html body .sdtn input{width:100%;text-align:center;font-weight:700;padding:5px}
+html body .sdtn input.sdtvE{background:#dcfce7}html body .sdtn input.sdtvB{background:#ecfccb}html body .sdtn input.sdtvS{background:#fef9c3}html body .sdtn input.sdtvF{background:#ffedd5}html body .sdtn input.sdtvM{background:#fee2e2}
+html body .sdtal textarea{width:100%;min-height:84px;line-height:1.45}
+html body.est-sge .sdtal{border-radius:0}
+/* ===================== critérios gerais: ficha do aluno e indicadores nos Critérios ===================== */
+html body .cgf .cgfh{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+html body .cgf .cgfn{flex:1;display:flex;flex-direction:column;min-width:0}
+html body .cgf .cgfs{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;background:var(--panel)}
+html body .cgf .cgfsh{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+html body .cgf .cgft b{font-size:16px}
+html body .cgf .cgfr{display:flex;align-items:center;gap:10px;margin:0;padding:4px 0 4px 14px;border-top:1px solid var(--line);font-weight:400;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink)}
+html body .cgf .cgfr span{flex:1}
+html body .cgf .cgfi{width:76px;text-align:center;flex:none}
+html body .cgf .cgfg{display:flex;align-items:baseline;gap:10px;padding:10px 12px;border-radius:12px;background:var(--soft,rgba(0,0,0,.04));margin-top:6px}
+html body .cgf .cgfg b{font-size:20px}
+html body .cgro{cursor:pointer;background:var(--soft,rgba(0,0,0,.04))}
+html body #view td.cgcel{cursor:pointer;text-decoration:underline dotted}
+html body #view tr.cgir td{padding-top:3px;padding-bottom:3px;border-top:0}
+html body #view tr.cgir .cgii{display:block;padding-left:34px;font-size:13.5px;color:var(--mut,#667)}
+html body #view tr.cgir .cgii::before{content:'↳ ';opacity:.6}
+html body #view tr.cgirb td{padding-left:34px;padding-bottom:8px}
+html body.est-sge :is(.cgf .cgfs,.cgf .cgfg){border-radius:0}
+html body #grid thead th.cgnome{white-space:normal;min-width:120px;line-height:1.2}
+html body .cgf .cgfsr{align-items:center;gap:8px;margin-top:6px}
+/* vista ampla (#ampv, z-index 420): o painel lateral, os menus de toque (ex.: «F» — não realizou), as dicas e os avisos abrem por cima dela */
+html body.amp-on #dwscrim{z-index:439}
+html body.amp-on #drawer{z-index:440}
+html body.amp-on #cmenu{z-index:460}
+html body.amp-on #tipbox{z-index:461}
+html body.amp-on #toast{z-index:470}
+html body #view b.mnro{display:inline-block;min-width:44px;padding:6px 8px;cursor:pointer}
+html body #view input.aucalc{font-style:italic;color:var(--mut,#667)}
+html body .expl .expt th{vertical-align:bottom;min-width:110px;line-height:1.2;white-space:normal}
+html body .expl .exger{display:flex;flex-direction:column;gap:6px;margin:8px 0 4px}
+html body .expl .exgr{display:grid;grid-template-columns:1fr auto 60px;gap:10px;align-items:baseline;padding:6px 10px;border:1px solid var(--line);border-radius:10px}
+html body .expl .exgr>b{text-align:right;font-size:16px}
+html body.est-sge .expl .exgr{border-radius:0}
+html body .mdpf{margin-top:10px}html body .mdpf .mdpfh{display:block;margin:4px 0 2px}html body .mdpf .mdpfc{display:block;margin:8px 0 4px;text-transform:uppercase;letter-spacing:.04em;font-size:11.5px}
+/* Painel da Turma: emblema da disciplina no canto (bandeira da língua ou código da UFCD) */
+html body #view .pnemb{float:right;margin:0 0 6px 16px;line-height:1}
+html body #view .pnembf svg{display:block;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+html body #view .pnembc{font-size:30px;font-weight:800;letter-spacing:.02em;color:var(--acc,#0b5e8a);padding:8px 14px;border:2px solid currentColor;border-radius:12px}
+html body.est-sge #view :is(.pnembc,.pnembf svg){border-radius:0}
+/* Relatório individual: dados do aluno mais limpos */
+.sheet .rdal .rdnm{font-size:17px;font-weight:700;margin:0 0 8px;line-height:1.25}
+.sheet .rdal .rdg{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.sheet .rdal .rdg>div{display:flex;flex-direction:column;border-bottom:1px solid #e3e6ea;padding-bottom:4px;min-width:0}
+.sheet .rdal .rdg small{font-size:9.5px;text-transform:uppercase;letter-spacing:.05em;color:#6b7280;font-weight:700}
+.sheet .rdal .rdg span{font-size:12.5px;overflow-wrap:anywhere}
+.sheet .rdal .rdg .rdw{grid-column:1/-1}
+/* Alunos: «Repet.» e «ASE» com largura para o texto todo (antes ficava «N…») */
+html body table.alst select[data-k="repetente"],html body table.alst select[data-k="ase"]{min-width:92px!important;width:auto!important;padding-right:26px!important;text-overflow:clip}
+html body #perfilap .pil{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+html body #perfilap .pir{display:grid;grid-template-columns:minmax(160px,260px) 1fr 54px;gap:12px;align-items:center}
+html body #perfilap .pirn{display:flex;flex-direction:column;min-width:0}
+html body #perfilap .pirn b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body #perfilap .pirb{position:relative;height:12px;border-radius:99px;background:var(--line,#e5e7eb);overflow:visible}
+html body #perfilap .pirb i{position:absolute;left:0;top:0;bottom:0;border-radius:99px}
+html body #perfilap .pirb u{position:absolute;top:-4px;bottom:-4px;width:2px;background:#374151;text-decoration:none}
+html body #perfilap .pirv{text-align:right;font-size:16px}
+html body.est-sge #perfilap .pirb,html body.est-sge #perfilap .pirb i{border-radius:0}
+/* Horário: dois (ou mais) tempos à mesma hora ficam lado a lado — antes empilhavam-se e o de baixo saía para cima da linha seguinte */
+html body #view table.hor td[data-cel]:where(.eh-11):not(._h){white-space:nowrap}
+html body #view table.hor td[data-cel]:where(.eh-11):not(._h)>*{display:inline-flex!important;flex-direction:column;justify-content:center;vertical-align:top;white-space:normal;width:calc(50% - 3px);box-sizing:border-box;margin:0 2px 0 0!important;height:100%;min-width:0}
+html body #view table.hor td[data-cel]:where(.eh-12):not(._h)>*{width:calc(33.33% - 3px)}
+html body #view table.hor td[data-cel]:where(.eh-11):not(._h)>[draggable]>.aula{height:100%;width:100%;margin:0!important}
+html body #view table.hor td[data-cel]:where(.eh-11):not(._h) .aula b{overflow:hidden;text-overflow:ellipsis}
+html body #view table.hor td[data-cel]:where(.eh-11):not(._h){box-shadow:inset 0 0 0 2px #e67e22;border-radius:10px}
+/* ===================== Nota em dúvida: aviso visível (cantos retos, contraste AA no claro e no escuro) ===================== */
+html body .ndv{display:inline-flex;align-items:center;gap:3px;margin-left:6px;padding:1px 5px;border:1px solid #b45309;border-radius:0;background:#fff3e0;color:#7a3e00;font-size:12.5px;font-weight:700;line-height:1.4;white-space:nowrap;vertical-align:middle;cursor:help}
+html body .ndv svg{flex:none;color:#b45309}
+html body table.modgrid td.mc .ndv{display:flex;justify-content:center;margin:2px 0 0}
+:root[data-theme="dark"] body .ndv,html body.escurox .ndv{background:#3d2a10;color:#ffcf8a;border-color:#e0a04a}
+:root[data-theme="dark"] body .ndv svg,html body.escurox .ndv svg{color:#ffcf8a}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body .ndv{background:#3d2a10;color:#ffcf8a;border-color:#e0a04a}:root:not([data-theme="light"]) body .ndv svg{color:#ffcf8a}}
+@media print{html body .ndv{display:none}}
+/* 1.231 · iPad e telemóvel: o desfoque do cabeçalho (ex.: tema Spruce) fazia a barra de ações «fixa no fundo» colar-se ao cabeçalho e tapar o título e os ícones — no toque o cabeçalho nunca cria contentor para elementos fixos */
+html body:is(.dev-ipad,.dev-tlm):is(.dev-ipad,.dev-tlm):is(.dev-ipad,.dev-tlm):is(.dev-ipad,.dev-tlm) #bar,
+html body:is(.dev-ipad,.dev-tlm):is(.dev-ipad,.dev-tlm):is(.dev-ipad,.dev-tlm):is(.dev-ipad,.dev-tlm) #main{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;filter:none!important;transform:none!important;contain:none!important;will-change:auto!important;perspective:none!important}
+html:root body.est-spruce.est-spruce.est-spruce:is(.dev-ipad,.dev-tlm) #bar{background:color-mix(in srgb,var(--sp-sky) 97%,#fff)!important}
