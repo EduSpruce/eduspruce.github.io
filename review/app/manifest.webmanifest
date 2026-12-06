@@ -1,0 +1,29 @@
+{
+ "name": "Spruce Review",
+ "short_name": "Spruce Review",
+ "description": "Avaliação dos sites dos alunos · Módulo 03 de TIC",
+ "lang": "pt-PT",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f5f3",
+ "theme_color": "#c2410c",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
